@@ -9,4 +9,3 @@ https://colab.research.google.com/drive/1JnRNS89sUJE_AfTdOsep3MCWpGEgjN3c?usp=sh
 ## Пример результата 
 ### Автоматически подобрана модель с высокой точностью (96%) на тестовой выборке: 
 
-<img align="center" src="https://github.com/user-attachments/assets/80071a4e-fdb4-4b09-b730-bf9aef567001" alt="Результат модели" width="70%" height="70%"/>
